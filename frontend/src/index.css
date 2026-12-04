@@ -1,0 +1,40 @@
+
+:root {
+  font-family: Arial, sans-serif;
+  color: #292640;
+  background: #f4f3fa;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100%;
+}
+
+body {
+  background: #f4f3fa;
+  color: #292640;
+}
+
+h1, h2, p {
+  color: inherit;
+}
+
+textarea {
+  background-color: #ffffff;
+  color: #292640;
+}
+
+textarea::placeholder {
+  color: #999999;
+}
+
+button {
+  font-family: inherit;
+}
